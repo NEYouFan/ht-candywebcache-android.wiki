@@ -1,5 +1,4 @@
 
-===================
 VersionChecker主要负责提供版本检测功能，根据用户请求获取最新版本信息。具体可以参考[需求分析文档](https://g.hz.netease.com/web-cache/dev-document/blob/master/CCVersionChecker/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90.md)，客户端与服务器字段约定同样参考需求文档中的约定。
 
 ## 自定义数据结构及接口
